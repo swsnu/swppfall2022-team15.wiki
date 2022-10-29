@@ -163,5 +163,485 @@ The list of sent notifications where user can check status of the sent notificat
 ![ERD](https://user-images.githubusercontent.com/55076957/198818865-3af6a462-3ff9-4acc-a880-8e9c0948287b.png)
 
 ### Path Table
+| Method | Path | Description |
+| --- | --- | --- |
+| GET | /api/notification/ |  |
+| POST | /api/notification/ |  |
+| GET | /api/notification/{id}/ |  |
+| PUT | /api/notification/{id}/ |  |
+| PATCH | /api/notification/{id}/ |  |
+| DELETE | /api/notification/{id}/ |  |
+| GET | /api/notificationlog/ |  |
+| GET | /api/project/ |  |
+| POST | /api/project/ |  |
+| GET | /api/project/{id}/ |  |
+| PUT | /api/project/{id}/ |  |
+| PATCH | /api/project/{id}/ |  |
+| DELETE | /api/project/{id}/ |  |
+| POST | /api/signin |  |
+| POST | /api/signup |  |
+| GET | /api/target/ |  |
+| POST | /api/target/ |  |
+| DELETE | /api/target/{id}/ |  |
+| GET | /api/template/ |  |
 
 ### Path Details
+---
+
+### [GET]/api/notification/
+
+### Responses
+
+- 200
+
+`application/json`
+
+```
+{
+  id: integer
+  reserved_at: string
+  status: string
+  type: string
+  created_at: string
+  updated_at: string
+  message: integer
+  project: integer
+}[]
+
+```
+
+---
+
+### [POST]/api/notification/
+
+### RequestBody
+
+- application/json
+
+```
+{
+  id: integer
+  reserved_at: string
+  status: string
+  type: string
+  message: integer
+  project: integer
+}
+
+```
+
+### Responses
+
+- 201
+
+`application/json`
+
+```
+{
+  id: integer
+  reserved_at: string
+  status: string
+  type: string
+  created_at: string
+  updated_at: string
+  message: {
+      content: string
+      title: title
+  }
+  project: integer
+}
+
+```
+
+---
+
+### [GET]api/notification/{id}/
+
+### Responses
+
+- 200
+
+`application/json`
+
+```
+{
+  id: integer
+  reserved_at: string
+  status: string
+  type: string
+  message: {
+      content: string
+      title: string
+  }
+  project: integer
+}
+
+```
+
+---
+
+### [DELETE]/api/notification/{id}/
+
+### Responses
+
+- 200
+
+---
+
+### [GET]/api/notification/upcoming
+
+### Responses
+
+- 200
+
+`application/json`
+
+```
+{
+  id: integer
+  reserved_at: string
+  status: string
+  type: string
+  created_at: string
+  updated_at: string
+  message: {
+      content: string
+      title: title
+  }
+  project: integer
+}[]
+
+```
+
+---
+
+### [GET]/api/notification/upcoming
+
+### Responses
+
+- 200
+
+`application/json`
+
+```
+    {
+  id: integer
+  reserved_at: string
+  status: string
+  type: string
+  created_at: string
+  updated_at: string
+  message: {
+      content: string
+      title: title
+  }
+  project: integer
+
+    }[]
+
+```
+
+---
+
+### [GET]/api/notificationlog/
+
+### Responses
+
+- 200
+
+`application/json`
+
+```
+{
+  id: integer
+  status: string
+  created_at: string
+  updated_at: string
+  reservation: integer
+  target: integer
+}[]
+
+```
+
+---
+
+### [GET]/api/project/
+
+### Responses
+
+- 200
+
+`application/json`
+
+```
+{
+  id: integer
+  name: string
+  project_type: string
+  created_at: string
+  updated_at: string
+  user: integer
+}[]
+
+```
+
+---
+
+### [POST]/api/project/
+
+### RequestBody
+
+- application/json
+
+```
+{
+  name: string
+  project_type: string
+}
+
+```
+
+### Responses
+
+- 201
+
+`application/json`
+
+```
+{
+  id: integer
+  name: string
+  project_type: string
+  created_at: string
+  updated_at: string
+  user: integer
+}
+
+```
+
+---
+
+### [GET]/api/project/{id}/
+
+### Responses
+
+- 200
+
+`application/json`
+
+```
+{
+  id: integer
+  name: string
+  project_type: string
+  created_at: string
+  updated_at: string
+  user: integer
+}
+
+```
+
+---
+
+### [PUT]/api/project/{id}/
+
+### RequestBody
+
+- application/json
+
+```
+{
+  id: integer
+  name: string
+  project_type: string
+  created_at: string
+  updated_at: string
+  user: integer
+}
+
+```
+
+### Responses
+
+- 200
+
+`application/json`
+
+```
+{
+  id: integer
+  name: string
+  project_type: string
+  created_at: string
+  updated_at: string
+  user: integer
+}
+
+```
+
+---
+
+### [DELETE]/api/project/{id}/
+
+### Responses
+
+- 200
+
+---
+
+### [POST]/api/signin
+
+### RequestBody
+
+- application/json
+
+```
+{
+  email: string
+  password: string
+}
+
+```
+
+### Responses
+
+- 200
+
+---
+
+### [POST]/api/signup
+
+### RequestBody
+
+- application/json
+
+```
+{
+  email: string
+  password: string
+  username: string
+}
+
+```
+
+### Responses
+
+- 201
+
+---
+
+### [GET]/api/target/
+
+### Responses
+
+- 200
+
+`application/json`
+
+```
+{
+    id: integer
+    username: string
+    email: string
+    data: object
+}[]
+
+```
+
+---
+
+### [POST]/api/target/
+
+### RequestBody
+
+- application/json
+
+```
+{
+    username: string
+    email: string
+    data: object
+}
+
+```
+
+### Responses
+
+- 201
+
+`application/json`
+
+```
+{
+    username: string
+    email: string
+    data: {}
+}
+
+```
+
+---
+
+### [DELETE]/api/target/{id}/
+
+### Responses
+
+- 200
+
+---
+
+### [GET]/api/template/
+
+### Responses
+
+- 200
+
+`application/json`
+
+```
+{
+  id: integer
+  title: string
+  content: string
+}[]
+
+```
+
+# Implementation Plan
+| Sprint | Page | Feature | Difficulty Level | Time | Person | Challenge |
+| --- | --- | --- | --- | --- | --- | --- |
+| 2 | - | Complete backend setup. (models, urls, etc.) | 4 | 90 |  |  |
+| 2 | - | Complete frontend setup. (dir settings, redux, etc.) | 4 | 90 |  |  |
+| 2 | Sign In | Finish Sign In Page Functions | 4 | 30 |  |  |
+| 2 | Sign Up | Finish Sign Up Page Functions | 4 | 30 |  |  |
+| 3 | Sign In | Finish Page Design | 1 | 20 |  |  |
+| 3 | Sign Up | Finish Page Design | 1 | 20 |  |  |
+| 3 | SideBar | Finish Sidebar Functions and Design (button redirects, etc.) | 3 | 75 |  |  |
+| 3 | Main Page | Complete project table, recent list and upcoming list | 3 | 120 |  |  |
+| 3 | ProjectsList | Finish ProjectsList Page Functions | 2 | 60 |  |  |
+| 3 | ProjectsDetails | Finish ProjectsDetails Page Functions | 2 | 60 |  |  |
+| 3 | TargetsList | Finish TargetsList Page Functions | 2 | 60 |  |  |
+| 3 | CreateProject | Finish CreateProject Alert Functions and Design | 3 | 75 |  |  |
+| 3 | CreateTarget | Finish CreateTarget Alert Functions and Design | 3 | 75 |  |  |
+| 3 | TemplatesList | Finish TemplatesList Functions and Design | 2 | 45 |  |  |
+| 4 | Main Page | Complete Analysis Chart and Finish Design | 5 | 90 |  |  |
+| 4 | Templates Page | Finish Templates Page Functions and Design | 4 | 120 |  |  |
+| 4 | HistoryList Page | Finish HistoryList Page Functions and Design | 3 | 90 |  |  |
+| 4 | ProjectsList | Finish ProjectsList Page Design | 1 | 30 |  |  |
+| 4 | ProjectsDetails | Finish ProjectsDetails Page Design | 1 | 30 |  |  |
+| 4 | TargetsList | Finish TargetsList Page Design | 1 | 30 |  |  |
+| 4 | NotificationList | Finish NotificationList Page Functions and Design | 3 | 90 |  |  |
+| 4 | CreateNotification | Finish CreateNotification Page Functions and Design | 3 | 90 |  |  |
+
+# Testing Plan
+## Unit Testing
+We will use Jest and React-Testing-Library for frontend unit testing. We are going to develop our service’s frontend using React, and by implementing appropriate testing codes, the testing tools will automatically test all units and show coverage.
+We are going to use Python unit testing tool and Django’s TestCase class to test backend.
+Our test coverage goal is 90%
+## Functional Testing
+Every API will be tested using Jest and React-Testing-Library for frontend using mock data, and Python unit test for backend, also using mock data.
+In sprint 3, we are going to test registration, sign in and templates.
+In sprint 4, we are going to test posting, editing and deleting projects, notifications and targets.
+## Acceptance & Integration testing
+We are going to use travis CI for integration testing.
+All user stories written in the Requirements and Specification document must be tested using Travis CI.
