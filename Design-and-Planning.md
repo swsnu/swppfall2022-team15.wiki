@@ -6,7 +6,7 @@
 # Functionality
 Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects', 'Targets', 'Templates' and 'History' category, and a Logout button.
 
-## SignIn Page 
+### SignIn Page 
 - Show 
 	- logo of the app.
 	- input boxes of email and password.
@@ -14,7 +14,7 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 	- login button and the information is right, it redirects to main page. If not, alert pops up and says wrong email or password was written.
 	- sign up link, user is redirected to sign up page.
 
-## SignUp Page
+### SignUp Page
 - Show 
 	- inputs for username, email address, password and password confrim.
 - If user clicks 
@@ -23,7 +23,7 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 		- If email & username dups are checked, inputs are not empty and pw is checked, user is registered
 		- Else, alert pops up and says the reason user cannot register
 
-## Main Page
+### Main Page
 - Show 
 	- side bar, current projects, upcoming notifications, recently sent notifications and their success/failure pie chart.
 - If user clicks
@@ -31,7 +31,7 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 	- a certain project folder, user is redirected to the respective project detail page.
 	- project create button, user is redirected to create project page.
 
-## Create Project Page
+### Create Project Page
 - Show 
 	- input box for project name.
 	- dropdown menu to select the type for the new project.
@@ -40,7 +40,7 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 	- confirm button, redirect to the previous page, whether its main page or project list page.
 	- cancel button, redirect to the previous page, whether its main page or project list page.
 
-## Project List Page
+### Project List Page
 - Show 
 	- created projects until now either in a table or by folder icons. By default, show the projects using folder icons. 
 - If user clicks 
@@ -49,7 +49,7 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 	- a certain project, user is redirected to the project detail page.
 	- edit button, user can change the project's name or its type.
 
-## Project Detail Page
+### Project Detail Page
 - Show
 	- project name, type, created date time, and updated date time.
 	- notification list where 
@@ -59,7 +59,7 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 	- new notification button, user is redirected to create notification page.
 	- 3 dot button of each notification, user can either edit or delete the notification.
 	
-## Create Notification Page
+### Create Notification Page
 - Show 
 	- input boxes for title, target and content of the notification
 - If user clicks	
@@ -69,28 +69,28 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 	- confirm button, redirect to the project detail page with new notification added to the notification list
 	- cancel button, redirect to the project detail page.
 	
-## Target List Page
+### Target List Page
 - Show
 	- target users until now in a table. The table consists of target's name, email and the related data.
 - If user clicks
 	- a certain target's 3 dot button, user can either delete or edit its contents. 
 	- new target button, user is redirected to create target page.
 	
-## Create Target Page
+### Create Target Page
 - Show 
 	- input boxes for target's name, email and data.
 - If user clicks
 	- confirm button, redirect to the target list page with new target added to the target list.
 	- cancel button, redirect to the target list page.
 	
-## History List Page
+### History List Page
 - Show
 	- list of sent notifications until now according to their status (success / failure). By default, show all sent notifications by default.
 	- list of sent notifications where user can check status of the sent notifications (success/failure), notification's target user, type and the related data(template, created date time, update date time, reserve date time). 
 - If user clicks 
 	- success button, show successfully sent notifications if the toggle button is on and, vice versa. Same applies to the fail toggle button.
 
-## Template List Page
+### Template List Page
 - Show
 	- list of templates that can be used for notifications.
 - If user clicks
