@@ -1,6 +1,7 @@
 # Document Revision History
 
 # System Architecture
+![System Architecture](https://user-images.githubusercontent.com/55076957/198819932-bf92d79f-a95c-48f7-89cd-994a546eef7a.png)
 
 # Functionality
 Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects', 'Targets', 'Templates' and 'History' category, and a Logout button.
@@ -14,7 +15,8 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 	- sign up link, user is redirected to sign up page.
 
 ## SignUp Page
-- Show inputs for username, email address, password and password confrim.
+- Show 
+	- inputs for username, email address, password and password confrim.
 - If user clicks 
 	- cancel button, redirect to sign in page.
 	- confirm button
@@ -22,7 +24,8 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 		- Else, alert pops up and says the reason user cannot register
 
 ## Main Page
-- Show side bar, current projects, upcoming notifications, recently sent notifications and their success/failure pie chart.
+- Show 
+	- side bar, current projects, upcoming notifications, recently sent notifications and their success/failure pie chart.
 - If user clicks
 	- a certain tab from the side bar, user is redirected to its respective page. 
 	- a certain project folder, user is redirected to the respective project detail page.
@@ -38,7 +41,8 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 	- cancel button, redirect to the previous page, whether its main page or project list page.
 
 ## Project List Page
-- Show created projects until now either in a table or by folder icons. By default, show the projects using folder icons. 
+- Show 
+	- created projects until now either in a table or by folder icons. By default, show the projects using folder icons. 
 - If user clicks 
 	- toggle view button, user can choose how the projects are displayed.
 	- new project button, user is redirected to create project page.
@@ -56,7 +60,8 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 	- 3 dot button of each notification, user can either edit or delete the notification.
 	
 ## Create Notification Page
-- Show input boxes for title, target and content of the notification
+- Show 
+	- input boxes for title, target and content of the notification
 - If user clicks	
 	- select notification type button, show the types of notification user can use for the new notification.
 	- select template button, show the types of template user can use, and set the template if user chooses a certain template.
@@ -81,8 +86,9 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 ## History List Page
 - Show
 	- list of sent notifications until now according to their status (success / failure). By default, show all sent notifications by default.
-The list of sent notifications where user can check status of the sent notifications (success/failure), notification's target user, type and the related data(template, created date time, update date time, reserve date time). 
--If user clicks success button, show successfully sent notifications if the toggle button is on and, vice versa. Same applies to the fail toggle button.
+	- list of sent notifications where user can check status of the sent notifications (success/failure), notification's target user, type and the related data(template, created date time, update date time, reserve date time). 
+- If user clicks 
+	- success button, show successfully sent notifications if the toggle button is on and, vice versa. Same applies to the fail toggle button.
 
 ## Template List Page
 - Show
