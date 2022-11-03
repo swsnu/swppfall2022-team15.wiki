@@ -1,10 +1,10 @@
-# 1. Document Revision History
+# Document Revision History
 - `Rev. 1.0 2022-10-29` - initial version
 
-# 2. System Architecture
+# 1. System Architecture
 ![System Architecture](https://user-images.githubusercontent.com/55076957/198819932-bf92d79f-a95c-48f7-89cd-994a546eef7a.png)
 
-# 3. Functionality
+# 2. Functionality
 Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects', 'Targets', 'Templates' and 'History' category, and a Logout button.
 
 ### 1. SignIn Page 
@@ -97,7 +97,7 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 - If user clicks
 	- preview button, show what sample notification according to that template would look like.
 
-# 4. Design Details
+# 3. Design Details
 ## 1. Frontend Details
 ### 1. View
 ![View](https://user-images.githubusercontent.com/55076957/198818776-41ca7cfb-8704-479a-9aa6-92d9a9f066b4.jpg)
@@ -614,7 +614,7 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 
 ```
 
-# 5. Implementation Plan
+# 4. Implementation Plan
 | Sprint | Page | Feature | Difficulty Level | Time | Person | Challenge |
 | --- | --- | --- | --- | --- | --- | --- |
 | 2 | - | Complete backend setup. (models, urls, etc.) | 4 | 90 |  |  |
@@ -640,7 +640,7 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 | 4 | NotificationList | Finish NotificationList Page Functions and Design | 3 | 90 |  |  |
 | 4 | CreateNotification | Finish CreateNotification Page Functions and Design | 3 | 90 |  |  |
 
-# 6. Testing Plan
+# 5. Testing Plan
 ## 1. Unit Testing
 We will use Jest and React-Testing-Library for frontend unit testing. We are going to develop our service’s frontend using React, and by implementing appropriate testing codes, the testing tools will automatically test all units and show coverage.
 We are going to use Python unit testing tool and Django’s TestCase class to test backend.
