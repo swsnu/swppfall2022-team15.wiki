@@ -273,10 +273,11 @@
         5. History Page
             - Sent Notifications List
 
-![Figure 1. User Interface Draft (created with Miro)](Requirements%20and%20Specifications%20226139266ed74c9cb21c74b7d47367fe/Untitled.jpeg)
 
 Figure 1. User Interface Draft (created with Miro)
 
+
 # **Document Revision History**
+![Team 15_Sprint 1_User Stories](https://user-images.githubusercontent.com/55076957/199636551-c89404cf-5e19-4193-a8fa-4bf8862dad30.jpg)
 
 - `Rev. 1.0 2022-10-15` - initial version
