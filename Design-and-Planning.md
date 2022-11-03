@@ -7,7 +7,7 @@
 # 3. Functionality
 Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects', 'Targets', 'Templates' and 'History' category, and a Logout button.
 
-### SignIn Page 
+### 1. SignIn Page 
 - Show 
 	- logo of the app.
 	- input boxes of email and password.
@@ -15,7 +15,7 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 	- login button and the information is right, it redirects to main page. If not, alert pops up and says wrong email or password was written.
 	- sign up link, user is redirected to sign up page.
 
-### SignUp Page
+### 2. SignUp Page
 - Show 
 	- inputs for username, email address, password and password confrim.
 - If user clicks 
@@ -24,7 +24,7 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 		- If email & username dups are checked, inputs are not empty and pw is checked, user is registered
 		- Else, alert pops up and says the reason user cannot register
 
-### Main Page
+### 3. Main Page
 - Show 
 	- side bar, current projects, upcoming notifications, recently sent notifications and their success/failure pie chart.
 - If user clicks
@@ -32,7 +32,7 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 	- a certain project folder, user is redirected to the respective project detail page.
 	- project create button, user is redirected to create project page.
 
-### Create Project Page
+### 4. Create Project Page
 - Show 
 	- input box for project name.
 	- dropdown menu to select the type for the new project.
@@ -41,7 +41,7 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 	- confirm button, redirect to the previous page, whether its main page or project list page.
 	- cancel button, redirect to the previous page, whether its main page or project list page.
 
-### Project List Page
+### 5. Project List Page
 - Show 
 	- created projects until now either in a table or by folder icons. By default, show the projects using folder icons. 
 - If user clicks 
@@ -50,7 +50,7 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 	- a certain project, user is redirected to the project detail page.
 	- edit button, user can change the project's name or its type.
 
-### Project Detail Page
+### 6. Project Detail Page
 - Show
 	- project name, type, created date time, and updated date time.
 	- notification list where 
@@ -60,7 +60,7 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 	- new notification button, user is redirected to create notification page.
 	- 3 dot button of each notification, user can either edit or delete the notification.
 	
-### Create Notification Page
+### 7. Create Notification Page
 - Show 
 	- input boxes for title, target and content of the notification
 - If user clicks	
@@ -70,45 +70,45 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 	- confirm button, redirect to the project detail page with new notification added to the notification list
 	- cancel button, redirect to the project detail page.
 	
-### Target List Page
+### 8. Target List Page
 - Show
 	- target users until now in a table. The table consists of target's name, email and the related data.
 - If user clicks
 	- a certain target's 3 dot button, user can either delete or edit its contents. 
 	- new target button, user is redirected to create target page.
 	
-### Create Target Page
+### 9. Create Target Page
 - Show 
 	- input boxes for target's name, email and data.
 - If user clicks
 	- confirm button, redirect to the target list page with new target added to the target list.
 	- cancel button, redirect to the target list page.
 	
-### History List Page
+### 10. History List Page
 - Show
 	- list of sent notifications until now according to their status (success / failure). By default, show all sent notifications by default.
 	- list of sent notifications where user can check status of the sent notifications (success/failure), notification's target user, type and the related data(template, created date time, update date time, reserve date time). 
 - If user clicks 
 	- success button, show successfully sent notifications if the toggle button is on and, vice versa. Same applies to the fail toggle button.
 
-### Template List Page
+### 11. Template List Page
 - Show
 	- list of templates that can be used for notifications.
 - If user clicks
 	- preview button, show what sample notification according to that template would look like.
 
 # 4. Design Details
-## Frontend Details
-### View
+## 1. Frontend Details
+### 1. View
 ![View](https://user-images.githubusercontent.com/55076957/198818776-41ca7cfb-8704-479a-9aa6-92d9a9f066b4.jpg)
 
-### Components
+### 2. Components
 ![Components](https://user-images.githubusercontent.com/55076957/198818792-cef98b93-f9f2-49e5-9f7e-ec469ffa3e3d.PNG)
 
-### Dependencies
+### 3. Dependencies
 ![Dependencies](https://user-images.githubusercontent.com/55076957/198818795-598160bc-933f-47db-9903-92e28e18803c.PNG)
 
-### Algorithms
+### 4. Algorithms
 - Components
     1. Sign Up
         - onConfirmClicked(): Submit inputs
@@ -165,11 +165,11 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
     4. Template
         - onPreviewClicked(): show what sample notification according to that template would look like
 
-## Backend Details
-### E-R Diagram
+## 2. Backend Details
+### 1. E-R Diagram
 ![ERD](https://user-images.githubusercontent.com/55076957/198818865-3af6a462-3ff9-4acc-a880-8e9c0948287b.png)
 
-### Path Table
+### 2. Path Table
 | Method | Path | Description |
 | --- | --- | --- |
 | GET | /api/notification/ |  |
@@ -192,7 +192,7 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 | DELETE | /api/target/{id}/ |  |
 | GET | /api/template/ |  |
 
-### Path Details
+### 3. Path Details
 ---
 
 ### [GET]/api/notification/
@@ -641,14 +641,14 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 | 4 | CreateNotification | Finish CreateNotification Page Functions and Design | 3 | 90 |  |  |
 
 # 6. Testing Plan
-## Unit Testing
+## 1. Unit Testing
 We will use Jest and React-Testing-Library for frontend unit testing. We are going to develop our service’s frontend using React, and by implementing appropriate testing codes, the testing tools will automatically test all units and show coverage.
 We are going to use Python unit testing tool and Django’s TestCase class to test backend.
 Our test coverage goal is 90%
-## Functional Testing
+## 2. Functional Testing
 Every API will be tested using Jest and React-Testing-Library for frontend using mock data, and Python unit test for backend, also using mock data.
 In sprint 3, we are going to test registration, sign in and templates.
 In sprint 4, we are going to test posting, editing and deleting projects, notifications and targets.
-## Acceptance & Integration testing
+## 3. Acceptance & Integration testing
 We are going to use travis CI for integration testing.
 All user stories written in the Requirements and Specification document must be tested using Travis CI.
