@@ -1,3 +1,6 @@
+# **Document Revision History**
+- `Rev. 1.0 2022-10-15` - initial version
+
 # 1. **Project Abstract**
 
 - NotiManager is a web service built to help users send notifications to more significant numbers of targets conveniently. Our service is looking to provide our customers with a reliable and easy-to-use notification system.
@@ -271,9 +274,4 @@
 
 
 Figure 1. User Interface Draft (created with Miro)
-
-
-# **Document Revision History**
 ![Team 15_Sprint 1_User Stories](https://user-images.githubusercontent.com/55076957/199636551-c89404cf-5e19-4193-a8fa-4bf8862dad30.jpg)
-
-- `Rev. 1.0 2022-10-15` - initial version
