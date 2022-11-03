@@ -1,7 +1,3 @@
-# Requirements and Specifications
-
-**Table of Contents**
-
 # 1. **Project Abstract**
 
 - NotiManager is a web service built to help users send notifications to more significant numbers of targets conveniently. Our service is looking to provide our customers with a reliable and easy-to-use notification system.
