@@ -1,0 +1,282 @@
+# Requirements and Specifications
+
+**Table of Contents**
+
+# 1. **Project Abstract**
+
+- NotiManager is a web service built to help users send notifications to more significant numbers of targets conveniently. Our service is looking to provide our customers with a reliable and easy-to-use notification system.
+- More specifically, our service is a universal notification system that allows customers to send web push, emails, webhooks, and such to external targets at any time on their demand using multiple protocols for server environments. We will also implement a dead letter queue as storage for messages that failed to be delivered.
+- In addition, we also provide two additional features that directly help our customers build their content. First, we provide them with reusable templates that can simply be chosen and filled in. We are planning to prepare templates for ads, news, surveys, updates, and more. Second, we are to implement a feature that suggests texts, where our customers can get help while writing messages as an option to complete a sentence with a single click, simplifying the creation problem into selection.
+- Finally, we show data analysis results to our customers. When our customers use templates from our suggestions, their users’ replies will be collected by our APIs. Using the data collected, we will show stats to our customers that are potentially very useful to them.
+
+# 2. **Customers**
+
+- NotiManager is available for anybody who needs to send messages to many recipients.
+- In detail, this includes, but is not limited to:
+    - Businesses that require their employees to stay connected to their teams
+    - Small teams working on B2C products with their resources put on business features
+    - Schools and Universities to keep their staff and students informed with updated information
+    - Individuals who are looking to promote something to the public
+
+# 3. **Competitive Landscape**
+
+- Following the trend of rapid growth in the software industry, we have found that there are numerous notification systems already in service *(OneSignal, LeanPlum, Pushbots)*. However, these services are specialized to certain types of customers, and certain types of target recipients. Also, as a customer, because there are so many types on the market, it is difficult for them to find the very best system that suits their needs. Our product aims to unify these into one service so that it is easier for customers to find and use a universal, but simple and reliable notification system. Our customers will only need to choose their desired type of message and target with a few clicks. Another advantage of a universal system is that it can become the foundation for newer ideas and developments. For example, we can work with people who constantly build new templates for our customers to use.
+- Plus, although notification itself is a must-have feature, it isn’t the main concern for businesses. Their interest lies heavier on other factors such as reliability, efficiency, and reusability. Our goal is to satisfy the interests of our customers by improving reliability and suggesting templates through the features we have mentioned above. Ultimately building an efficient system responsible for multiple issues that are brought up by the customers.
+
+# 4. User Stories
+
+## 4-1. Authorization
+
+### 4-1-1. Sign Up (Create Account)
+
+- **Actors**: Users who want to join our service
+- **Precondition**: The user has not created his/her account yet
+- **Trigger**: User clicks `Sign Up` button on the Login page
+- **Scenario**:
+    - Sign Up:
+        1. The user is directed to the Login page
+        2. The user clicks `Sign Up` on the Login page and is redirected to the Sign-Up page
+        3. The page displays Username, Email, Password, and Password-Confirm forms, as well as the `Confirm` and `Cancel` buttons
+        4. The user fills up the required fields: Username, Email, Password, and Password-Confirm
+        5. The user clicks the `Sign Up` button
+- **Exceptions**
+    - The user does not fill out all the required fields
+    - User filled email or username is already registered to the service
+    - Password and Password-Confirm fields do not match
+- **Acceptance Test**:
+    - If email and username are not already registered in the service, a new user account must be generated
+    - The user should be redirected to the login page
+
+### 4-1-2. Sign In (Login)
+
+- **Actors**: Users already signed up for the service
+- **Precondition**: The user has already created his/her account in the past
+- **Trigger**: The user clicks `Login` button on the Login page.
+- **Scenario**:
+    - Sign In:
+        1. The user is directed to the Login page
+        2. The page displays Username and Password forms, as well as the `Sign up` , `Confirm` and `Cancel` buttons
+        3. The user fills up the required fields: Username and Password
+        4. The user clicks the `Login` button
+- **Exceptions:**
+    - The user does not fill out the fields
+    - The user fills in an incorrect id or password
+- **Acceptance Test**:
+    - If the user fills in the correct id and password combination, the user successfully logs in and is redirected to the main page
+
+## 4-2. Main Page
+
+### 4-2-1. View Main Page
+
+- **Actors**: Users
+- **Precondition**: The user must be logged in
+- **Triggers**:
+    - The user successfully logs in
+    - The user clicks the `Home` button on the sidebar
+- **Scenario**:
+    - Main Page:
+        1. The page displays:
+            - `Home`, `Projects` , `Targets`, `Templates` , and `History` buttons on the sidebar
+            - Table of projects
+            - List of upcoming notifications
+            - Simplified analysis of notifications in the past
+            - List of recently sent notifications
+- **Exceptions**:
+    - None
+- **Acceptance Test:**
+    - The sidebar with buttons, the projects table, the list of upcoming notifications, the simple analysis, and the list of recent history are displayed correctly
+
+## 4-3. Projects
+
+### 4-3-1. Create Project
+
+- **Actors**: Users
+- **Precondition**: The user must be logged in
+- **Triggers**:
+    - The user clicks the `New Project` button on the projects page
+    - The user clicks the `New Project` button (*or the plus button depending on the design*) on main page
+- **Scenario**:
+    - Create Project:
+        1. The page displays ProjectName, ProjectType fields, and the `Create` button
+        2. The user fills up the required fields: ProjectName and Project Type
+        3. The user clicks the `Create` button
+- **Exceptions**:
+    - The user does not fill up the required fields
+    - The user already created a project with the same name filled up in the ProjectName field
+- **Acceptance Test**:
+    - A new project with the name entered is created
+
+### 4-3-2. View Projects
+
+- **Actors**: Users
+- **Precondition**: The user must be logged in and have created 1 or more projects
+- **Trigger**:  The user clicks `Projects` button on the sidebar
+- **Scenario**:
+    - View Projects:
+        1. The page displays a list of projects with its name, type of project (type of target users), and the most recently sent notification
+- **Exception**:
+    - The user has no projects created yet
+- **Acceptance Test:**
+    - The list is displayed correctly
+
+### 4-3-3. View Project Detail (Notification History)
+
+- **Actors**: Users
+- **Precondition**: The user must be logged in and have created 1 or more projects
+- **Trigger**: User clicks project name link
+- **Scenario**:
+    - View Project Detail:
+        1. The page displays:
+            - The list of sent (past) notifications
+                - Success/Failure, Title, Targets, Content, Date/Time
+            - The list of reserved (future) notifications
+                - Title, Targets, Content, Date/Time
+            - The `New Notification` button
+- **Exceptions**:
+    - The user has no notifications sent in the past
+    - The user has no notifications reserved
+- **Acceptance Test**:
+    - The page is displayed correctly
+
+### 4-3-4. Create New Notification
+
+- **Actors**: Users who want to send notifications
+- **Precondition**: The user must be logged in and have created 1 or more projects
+- **Trigger**: The user clicks on the `New Notification` button on the project detail page
+- **Scenario**:
+    - Create New Notification:
+        1. The page displays
+            - Notification type, title, schedule, target, and choose-template fields
+            - Content fields (depends on the template chosen)
+            - `Create` button
+        2. The user fills out the fields
+        3. User chooses template
+        4. The user fills out the content fields
+        5. The user clicks the `Create` button 
+- **Exceptions**
+    - The user does not fill out the required fields
+- **Acceptance Test**:
+    - A new notification with entered data is created
+    - Notification enters queue
+    - Notification will be sent at the scheduled time
+    - Depending on the project type, the notification must vary
+
+## 4-4. Targets
+
+### 4-4-1. View and Manage Target User List
+
+- **Actors**: Users
+- **Precondition**: The user must be logged in and have created 1 or more projects
+- **Trigger**: User clicks `Targets`button on the sidebar
+- **Scenarios**:
+    - View Target User List:
+        1. The page displays a list of target users with sending types. The target user has the data required for sending according to the sending type
+    - Delete existing users in the list:
+        1. The user checks the checkboxes of the users he/she wants to remove from the list
+        2. The user clicks `Delete` button
+    - Add new user(s) to the list:
+        1. The user clicks `Add` button
+        2. The page displays an alert with fields
+        3. The user fills in information about the user(s) he/she wants to add. (sending type, name, target address)
+        4. The user clicks `Confirm` button within the alert
+- **Exceptions**:
+    - The user clicks the delete button without any checkboxes checked
+    - The user does not fill up the required fields in the add user(s) alert
+- **Acceptance Test**:
+    - The target user list is displayed correctly
+    - The target user is deleted successfully (DB and page)
+    - The target user is added successfully (DB and page)
+
+## 4-5. Templates
+
+### 4-5-1. View Templates List
+
+- **Actors**: Users
+- **Precondition**: The user must be logged in
+- **Trigger**: The user clicks `Templates` button on the sidebar
+- **Scenario**:
+    - View Templates List:
+        1. The page displays available the templates list with compatible sending types as well as a `filter` button
+    - Filter templates with sending types
+        1. The user clicks the `filter` button
+        2. The page displays alerts with sending types
+        3. The user chooses sending types
+        4. The user clicks `Confirm` button
+        5. The page displays templates that are compatible with the sending types chosen by the user
+- **Exceptions**:
+    - The user does not choose any sending types in the alert
+- **Acceptance Test**:
+    - The template list is displayed correctly and can be filtered
+
+## 4-6. History
+
+### 4-6-1. View All Notification Histories
+
+- **Actors**: Users
+- **Precondition**: The user must be logged in and have created 1 or more projects
+- **Triggers**: The user clicks on the `History` button on the sidebar
+- **Scenario**:
+    - View Project Detail:
+        1. The page displays:
+            - The list of sent (past) notifications
+                - Success/Failure, Project Name, Title, Targets, Content, Date/Time
+            - The list of reserved (future) notifications
+                - Title, Project Name, Targets, Content, Date/Time
+- **Exceptions**:
+    - The user has had no notifications sent in the past
+    - The user has no notifications reserved
+- **Acceptance Test:**
+    - The page is displayed correctly
+
+# 5. User Interface Requirements
+
+1. Login Page:
+    - Email/Username Form
+    - Password Form
+    - Login Button
+    - Sign Up Button
+2. Sign Up Page:
+    - Email Form
+    - Username Form
+    - Password Form
+    - Password Confirm Form
+    - Sign Up Button
+3. Background:
+    1. Sidebar
+        - Home Button
+        - Projects Button
+        - Targets Button
+        - Templates Button
+        - History Button
+    2. Separate Pages:
+        1. Main Page (Home)
+            - Projects Table
+            - New Project Button
+            - Recent Notifications List
+            - Upcoming Notifications List
+            - Simplified Analysis Chart
+        2. Projects Page
+            1. Projects Main Page
+                - Projects Table
+                - New Project Button
+            2. Project Details Page
+                - Sent Notifications List
+                - Reserved Notifications List
+                - New Notification Button
+        3. Targets Page
+            - Target Users List
+            - Add Target(s) Button
+            - Remove Target(s) Button
+        4. Templates Page
+            - Templates List
+            - Filter Button
+        5. History Page
+            - Sent Notifications List
+
+![Figure 1. User Interface Draft (created with Miro)](Requirements%20and%20Specifications%20226139266ed74c9cb21c74b7d47367fe/Untitled.jpeg)
+
+Figure 1. User Interface Draft (created with Miro)
+
+# **Document Revision History**
+
+- `Rev. 1.0 2022-10-15` - initial version
