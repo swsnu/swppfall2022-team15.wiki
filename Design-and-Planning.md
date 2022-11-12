@@ -1,5 +1,6 @@
 # Document Revision History
 - `Rev. 1.0 2022-10-29` - initial version
+- `Rev. 1.1 2022-11-12` - 
 
 # 1. System Architecture
 ![System Architecture](https://user-images.githubusercontent.com/55076957/198819932-bf92d79f-a95c-48f7-89cd-994a546eef7a.png)
