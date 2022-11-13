@@ -1,7 +1,8 @@
 # Document Revision History
 - `Rev. 1.0 2022-10-29` - Initial version
 - `Rev. 1.1 2022-11-12` - Revised at Sprint 3
-  - edit project create page
+  - Edited project create page
+  - Add message list page and message create modal. 
 
 # 1. System Architecture
 ![System Architecture](https://user-images.githubusercontent.com/55076957/198819932-bf92d79f-a95c-48f7-89cd-994a546eef7a.png)
