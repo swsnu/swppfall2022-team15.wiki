@@ -5,7 +5,8 @@
   - Add message list page and message create modal. 
 
 # 1. System Architecture
-![System Architecture](https://user-images.githubusercontent.com/55076957/198819932-bf92d79f-a95c-48f7-89cd-994a546eef7a.png)
+![System Architecture (Sprint 3)](https://user-images.githubusercontent.com/55076957/201513787-27f5a803-1406-42df-bbae-1ee706008c3b.png)
+
 
 # 2. Functionality
 Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects', 'Targets', 'Templates' and 'History' category, and a Logout button.
