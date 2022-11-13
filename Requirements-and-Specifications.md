@@ -71,6 +71,8 @@
 ## 4-2. Main Page
 
 ### 4-2-1. View Main Page
+<img width="1000" alt="image" src="https://user-images.githubusercontent.com/35989106/201512738-fe234451-1cd4-41bc-9c66-73c3068069f7.png">
+
 
 - **Actors**: Users
 - **Precondition**: The user must be logged in
@@ -93,6 +95,7 @@
 ## 4-3. Projects
 
 ### 4-3-1. Create Project
+<img width="860" alt="image" src="https://user-images.githubusercontent.com/35989106/201512762-d85d3c05-aeb2-42ba-a48b-61fa4ea4e557.png">
 
 - **Actors**: Users
 - **Precondition**: The user must be logged in
@@ -111,6 +114,7 @@
     - A new project with the name entered is created
 
 ### 4-3-2. View Projects
+<img width="1000" alt="image" src="https://user-images.githubusercontent.com/35989106/201512787-ead46cb2-cf1e-471e-90fd-fcfc9777e4b5.png">
 
 - **Actors**: Users
 - **Precondition**: The user must be logged in and have created 1 or more projects
@@ -124,6 +128,8 @@
     - The list is displayed correctly
 
 ### 4-3-3. View Project Detail (Notification History)
+<img width="1000" alt="image" src="https://user-images.githubusercontent.com/35989106/201512837-cd11feb0-efb7-4a82-b5b1-b5d88a4fe164.png">
+
 
 - **Actors**: Users
 - **Precondition**: The user must be logged in and have created 1 or more projects
@@ -143,6 +149,8 @@
     - The page is displayed correctly
 
 ### 4-3-4. Create New Notification
+<img width="1000" alt="image" src="https://user-images.githubusercontent.com/35989106/201512827-3afa967e-4e74-4b54-8728-1db4eac7104e.png">
+
 
 - **Actors**: Users who want to send notifications
 - **Precondition**: The user must be logged in and have created 1 or more projects
@@ -168,6 +176,10 @@
 ## 4-4. Targets
 
 ### 4-4-1. View and Manage Target User List
+<img width="1000" alt="image" src="https://user-images.githubusercontent.com/35989106/201512868-0433556b-334f-4d83-a3c8-88930f5437c3.png">
+
+<img width="801" alt="image" src="https://user-images.githubusercontent.com/35989106/201512889-af23d049-7e10-410e-bcd7-c9e5c2ba2d35.png">
+
 
 - **Actors**: Users
 - **Precondition**: The user must be logged in and have created 1 or more projects
