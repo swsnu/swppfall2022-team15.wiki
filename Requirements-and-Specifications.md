@@ -153,7 +153,7 @@
 
 ### 4-3-4. Create New Notification
 <img width="1000" alt="image" src="https://user-images.githubusercontent.com/35989106/201512827-3afa967e-4e74-4b54-8728-1db4eac7104e.png">
-( More fields should be added including "TargetUserC
+( More fields and steps should be added including TargetUser / Message Creation )
 
 - **Actors**: Users who want to send notifications
 - **Precondition**: The user must be logged in and have created 1 or more projects
