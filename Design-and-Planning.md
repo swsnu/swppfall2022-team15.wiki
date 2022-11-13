@@ -1,7 +1,7 @@
 # Document Revision History
 - `Rev. 1.0 2022-10-29` - Initial version
 - `Rev. 1.1 2022-11-12` - Revised at Sprint 3
-  - 수정사항
+  - edit project create page
 
 # 1. System Architecture
 ![System Architecture](https://user-images.githubusercontent.com/55076957/198819932-bf92d79f-a95c-48f7-89cd-994a546eef7a.png)
@@ -34,21 +34,21 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 	- a certain project folder, user is redirected to the respective project detail page.
 	- project create button, user is redirected to create project page.
 
-### 4. Create Project Page
+### 4. Create Project Modal
 - Show 
 	- input box for project name.
 	- dropdown menu to select the type for the new project.
 - If user clicks 
 	- select project type button, show the types of project user can use for the new project. 
 	- confirm button, redirect to the previous page, whether its main page or project list page.
-	- cancel button, redirect to the previous page, whether its main page or project list page.
+	- click outside of modal, return to the previous page.
 
 ### 5. Project List Page
 - Show 
 	- created projects until now either in a table or by folder icons. By default, show the projects using folder icons. 
 - If user clicks 
 	- toggle view button, user can choose how the projects are displayed.
-	- new project button, user is redirected to create project page.
+	- new project button, create project modal pops up  above the page.
 	- a certain project, user is redirected to the project detail page.
 	- edit button, user can change the project's name or its type.
 
