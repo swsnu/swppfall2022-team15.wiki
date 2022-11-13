@@ -141,10 +141,10 @@
     - View Project Detail:
         1. The page displays:
             - The list of sent (past) notifications
-                - id, Type, Status, Message, Reserved At
+                - Id, Type, Status, Message, Reserved At
             - The list of reserved (future) notifications
-                - Title, Targets, Content, Date/Time
-            - The `New Notification` button
+                - Fields are identical
+            - The `Create Notification` button
 - **Exceptions**:
     - The user has no notifications sent in the past
     - The user has no notifications reserved
