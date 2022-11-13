@@ -71,6 +71,9 @@
 ## 4-2. Main Page
 
 ### 4-2-1. View Main Page
+<img width="1000" alt="image" src="https://user-images.githubusercontent.com/35989106/201513307-d4263756-f5cd-49ed-a397-ccc6dcf61e58.png">
+
+
 <img width="1000" alt="image" src="https://user-images.githubusercontent.com/35989106/201512738-fe234451-1cd4-41bc-9c66-73c3068069f7.png">
 
 
