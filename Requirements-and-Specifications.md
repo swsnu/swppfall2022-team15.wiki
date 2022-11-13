@@ -1,5 +1,6 @@
 # **Document Revision History**
 - `Rev. 1.0 2022-10-15` - initial version
+- `Rev. 1.1 2022-11-04` - after mid presentation
 
 # 1. **Project Abstract**
 
@@ -47,6 +48,7 @@
     - The user should be redirected to the login page
 
 ### 4-1-2. Sign In (Login)
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/35989106/201512582-7d5be85a-87b0-4fff-9015-6b78bf4ec29b.png">
 
 - **Actors**: Users already signed up for the service
 - **Precondition**: The user has already created his/her account in the past
@@ -62,6 +64,7 @@
     - The user fills in an incorrect id or password
 - **Acceptance Test**:
     - If the user fills in the correct id and password combination, the user successfully logs in and is redirected to the main page
+
 
 ## 4-2. Main Page
 
