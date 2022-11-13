@@ -48,7 +48,7 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 	- created projects until now either in a table or by folder icons. By default, show the projects using folder icons. 
 - If user clicks 
 	- toggle view button, user can choose how the projects are displayed.
-	- new project button, create project modal pops up  above the page.
+	- new project button, create project modal pops up above the page.
 	- a certain project, user is redirected to the project detail page.
 	- edit button, user can change the project's name or its type.
 
@@ -98,6 +98,21 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 	- list of templates that can be used for notifications.
 - If user clicks
 	- preview button, show what sample notification according to that template would look like.
+
+### 12. Message List page
+- Show
+	- list of messages that were used for given projects.
+- If user clicks
+	- new message button, create message modal pops up above the page.
+
+### 13. Message Create Modal
+- Show 
+	- dropdown menu to select the type for the new project.
+	- input box for contents of the message.
+- If user clicks 
+	- select project type button, show the types of project user can use for the new message. 
+	- confirm button, redirect to message list page.
+	- click outside of modal, return to message list page.
 
 # 3. Design Details
 ## 1. Frontend Details
