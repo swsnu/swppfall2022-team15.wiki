@@ -104,12 +104,12 @@
     - The user clicks the `New Project` button (*or the plus button depending on the design*) on main page
 - **Scenario**:
     - Create Project:
-        1. The page displays ProjectName, ProjectType fields, and the `Create` button
-        2. The user fills up the required fields: ProjectName and Project Type
-        3. The user clicks the `Create` button
+        1. The page displays Name, ProjectType fields, and the `CONFIRM` button
+        2. The user fills up the required fields: Name and Project Type
+        3. The user clicks the `CONFIRM` button
 - **Exceptions**:
-    - The user does not fill up the required fields
-    - The user already created a project with the same name filled up in the ProjectName field
+    - The user does not select the required fields
+    - The user already created a project with the same name filled up in the Name field
 - **Acceptance Test**:
     - A new project with the name entered is created
 
