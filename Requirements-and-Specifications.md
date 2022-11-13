@@ -150,7 +150,7 @@
 
 ### 4-3-4. Create New Notification
 <img width="1000" alt="image" src="https://user-images.githubusercontent.com/35989106/201512827-3afa967e-4e74-4b54-8728-1db4eac7104e.png">
-
+( More fields should be added including "TargetUserC
 
 - **Actors**: Users who want to send notifications
 - **Precondition**: The user must be logged in and have created 1 or more projects
@@ -158,15 +158,14 @@
 - **Scenario**:
     - Create New Notification:
         1. The page displays
-            - Notification type, title, schedule, target, and choose-template fields
+            - Notification type, target user, and message fields
             - Content fields (depends on the template chosen)
-            - `Create` button
-        2. The user fills out the fields
-        3. User chooses template
-        4. The user fills out the content fields
-        5. The user clicks the `Create` button 
+            - `CONFIRM` button
+        2. The user selects the notification type
+        3. The user selects the target user
+        4. The user selects message
 - **Exceptions**
-    - The user does not fill out the required fields
+    - The user does not select the required fields
 - **Acceptance Test**:
     - A new notification with entered data is created
     - Notification enters queue
