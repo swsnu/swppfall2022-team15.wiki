@@ -28,6 +28,8 @@
 ## 4-1. Authorization
 
 ### 4-1-1. Sign Up (Create Account)
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/35989106/201512694-9a23924d-0e29-47d9-8148-927cdaf2cc06.png">
+
 
 - **Actors**: Users who want to join our service
 - **Precondition**: The user has not created his/her account yet
