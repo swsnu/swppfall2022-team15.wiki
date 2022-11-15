@@ -16,8 +16,8 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 	- logo of the app.
 	- input boxes of email and password.
 - If user clicks 
-	- login button and the information is right, it redirects to main page. If not, alert pops up and says wrong email or password was written.
-	- sign up link, user is redirected to sign up page.
+	- login button and the information is right, it redirects to main page. If not, error message pops up and says wrong email or password was written.
+	- sign up button, user is redirected to sign up page.
 
 ### 2. SignUp Page
 - Show 
@@ -25,8 +25,8 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 - If user clicks 
 	- cancel button, redirect to sign in page.
 	- confirm button
-		- If email & username dups are checked, inputs are not empty and pw is checked, user is registered
-		- Else, alert pops up and says the reason user cannot register
+		- If email & username dups are checked, inputs are not empty and pw is checked, user is registered.
+		- Else, error message pops up and says the reason user cannot register.
 
 ### 3. Main Page
 - Show 
@@ -34,18 +34,9 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 - If user clicks
 	- a certain tab from the side bar, user is redirected to its respective page. 
 	- a certain project folder, user is redirected to the respective project detail page.
-	- project create button, user is redirected to create project page.
+	- project create button, create project modal pops up above the page.
 
-### 4. Create Project Modal
-- Show 
-	- input box for project name.
-	- dropdown menu to select the type for the new project.
-- If user clicks 
-	- select project type button, show the types of project user can use for the new project. 
-	- confirm button, redirect to the previous page, whether its main page or project list page.
-	- click outside of modal, return to the previous page.
-
-### 5. Project List Page
+### 4. Project List Page
 - Show 
 	- created projects until now either in a table or by folder icons. By default, show the projects using folder icons. 
 - If user clicks 
@@ -53,6 +44,15 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 	- new project button, create project modal pops up above the page.
 	- a certain project, user is redirected to the project detail page.
 	- edit button, user can change the project's name or its type.
+
+### 5. Create Project Modal
+- Show 
+	- input box for project name.
+	- dropdown menu to select the type for the new project.
+- If user clicks 
+	- dropdwon menu, show the types of project user can use for the new project (Individual or Organization). 
+	- confirm button, redirect to the previous page, whether its main page or project list page.
+	- click outside of modal, return to the previous page, whether its main page or project list page.
 
 ### 6. Project Detail Page
 - Show
