@@ -650,14 +650,17 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 | 3 | CreateProject | Finish CreateProject Alert Functions and Design | 3 | 75 |  |  |
 | 3 | CreateTarget | Finish CreateTarget Alert Functions and Design | 3 | 75 |  |  |
 | 3 | TemplatesList | Finish TemplatesList Functions and Design | 2 | 45 |  |  |
-| 4 | Main Page | Complete Analysis Chart and Finish Design | 5 | 90 |  |  |
-| 4 | Templates Page | Finish Templates Page Functions and Design | 4 | 120 |  |  |
-| 4 | HistoryList Page | Finish HistoryList Page Functions and Design | 3 | 90 |  |  |
-| 4 | ProjectsList | Finish ProjectsList Page Design | 1 | 30 |  |  |
-| 4 | ProjectsDetails | Finish ProjectsDetails Page Design | 1 | 30 |  |  |
-| 4 | TargetsList | Finish TargetsList Page Design | 1 | 30 |  |  |
-| 4 | NotificationList | Finish NotificationList Page Functions and Design | 3 | 90 |  |  |
-| 4 | CreateNotification | Finish CreateNotification Page Functions and Design | 3 | 90 |  |  |
+| 4 | Main Page | Complete project table's view toggle | 4 | 90 |  |  |
+| 4 | CreateMessage | CreateMessage Modal Function for Slack and Design | 4 | 110 |  |  |
+| 4 | SideBar | Add Sidebar Logo, User Tab (design only) and Tab Item Hover action | 3 | 80 |  |  |
+| 4 | Login | Finish Frontend and Backend Tokenization (User state, Project State, Notification State) | 4 | 100 |  |  |
+| 4 | Backend Reconstruction | Reconstruct Backend Table with Notification Group | 4 | 120 |  |  |
+| 4 | CreateNotification | Finish Adding Notification on Backend | 4 | 120 |  |  |
+| 4 | MultiStepForm | Finish MultiStep Function and Design (Test Required) | 4 | 100 |  |  |
+| 5 | CreateMessage | Finish CreateMessage Modal Function for remaining types and Design | 3 | 100 |  |  |
+| 5 | Main Page | Complete Analysis Chart and Finish Design | 5 | 90 |  |  |
+| 5 | Templates Page | Finish Templates Page Functions and Design | 4 | 120 |  |  |
+| 5 | HistoryList Page | Finish HistoryList Page Functions and Design | 3 | 90 |  |  |
 
 # 5. Testing Plan
 ## 1. Unit Testing
