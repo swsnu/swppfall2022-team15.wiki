@@ -96,12 +96,9 @@
 
 ### 4-2-2. MultiStep Form Page
 
-![image]()
-https://user-images.githubusercontent.com/55076957/204078263-9b45bce1-578f-4397-babe-60c4e27edf44.png
-<img width="1000" alt="image" src="">
-<img width="1000" alt="image" src="">
-<img width="1000" alt="image" src="">
-
+<img width="1000" alt="image" src="https://user-images.githubusercontent.com/55076957/204078263-9b45bce1-578f-4397-babe-60c4e27edf44.png">
+<img width="1000" alt="image" src="https://user-images.githubusercontent.com/55076957/204078313-6783f0b7-c856-4695-aacb-7e02f704c2b4.png">
+<img width="1000" alt="image" src="https://user-images.githubusercontent.com/55076957/204078325-c0cc356d-38f8-457c-968a-ea95bfd3adfc.png">
 
 - **Actors**: Users
 - **Precondition**: The user must be logged in and have created 1 or more projects
