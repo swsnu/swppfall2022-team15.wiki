@@ -1,6 +1,7 @@
 # **Document Revision History**
 - `Rev. 1.0 2022-10-15` - initial version
 - `Rev. 1.1 2022-11-04` - after mid presentation
+- `Rev. 1.2 2022-11-26` - Sprint 4
 
 # 1. **Project Abstract**
 
@@ -72,10 +73,8 @@
 
 ### 4-2-1. View Main Page
 <img width="1000" alt="image" src="https://user-images.githubusercontent.com/35989106/201513307-d4263756-f5cd-49ed-a397-ccc6dcf61e58.png">
-
-
-<img width="1000" alt="image" src="https://user-images.githubusercontent.com/35989106/201512738-fe234451-1cd4-41bc-9c66-73c3068069f7.png">
-
+<img width="1000" alt="image" src="https://user-images.githubusercontent.com/55076957/204077626-bc9e5651-b857-4030-aa9c-fd6c36381ad9.png">
+<img width="1000" alt="image" src="https://user-images.githubusercontent.com/55076957/204077624-7ff070ec-36ec-4072-9a4b-4cc114929757.png">
 
 - **Actors**: Users
 - **Precondition**: The user must be logged in
@@ -85,8 +84,8 @@
 - **Scenario**:
     - Main Page:
         1. The page displays:
-            - `Home`, `Projects` , `Targets`, `Templates` , and `History` buttons on the sidebar
-            - Table of projects
+            - App logo, `User`, `Home`, `Projects` , `Targets`, `Messages`, `Templates` , `History`, `logout` buttons on the sidebar
+            - Table of projects and view toggle button
             - List of upcoming notifications
             - Simplified analysis of notifications in the past
             - List of recently sent notifications
@@ -94,6 +93,33 @@
     - None
 - **Acceptance Test:**
     - The sidebar with buttons, the projects table, the list of upcoming notifications, the simple analysis, and the list of recent history are displayed correctly
+
+### 4-2-2. MultiStep Form Page
+
+![image]()
+https://user-images.githubusercontent.com/55076957/204078263-9b45bce1-578f-4397-babe-60c4e27edf44.png
+<img width="1000" alt="image" src="">
+<img width="1000" alt="image" src="">
+<img width="1000" alt="image" src="">
+
+
+- **Actors**: Users
+- **Precondition**: The user must be logged in and have created 1 or more projects
+- **Triggers**:
+    - The user successfully logs in
+    - The user clicks the `New Notification` button on one of the projects
+- **Scenario**:
+    - MultiStep Form Page:
+        1. The page displays:
+            - Message, target user, notification create page for each stage and, show each create page's required fields
+                - Stage #1 Create Message
+                - Stage #2 Create Target User
+                - Stage #3 Create Notification
+            - Back button and next button
+- **Exceptions**:
+    - The user does not provide input for the required fields
+- **Acceptance Test:**
+    - The stage steppers, back button, next(finish) button, respective create pages are displayed correctly
 
 ## 4-3. Projects
 
@@ -245,6 +271,37 @@
     - The user has no notifications reserved
 - **Acceptance Test:**
     - The page is displayed correctly
+
+## 4-7. Messages
+
+### 4-4-1. View and Manage Message List
+<img width="1439" alt="Message Page Tabs" src="https://user-images.githubusercontent.com/55076957/204076830-f8648379-0ff6-463b-91e7-db9f584cb6ee.png">
+
+<img width="1440" alt="MessageCreateModal Type" src="https://user-images.githubusercontent.com/55076957/204076838-04d991be-bed5-48af-a1ef-b114c579abc3.png">
+
+<img width="1439" alt="MessageCreateModal HelperText" src="https://user-images.githubusercontent.com/55076957/204076843-fcb961f1-464d-4b71-a69b-79c56dac7c96.png">
+
+- **Actors**: Users
+- **Precondition**: The user must be logged in
+- **Trigger**: User clicks `Messages`button on the sidebar
+- **Scenarios**:
+    - View Messages List:
+        1. The page displays a list of messages and their related data according to its respective notification type. 
+    - Delete existing messages in the list:
+        1. The user checks the checkboxes of the messages he/she wants to remove from the list
+        2. The user clicks `Delete` button
+    - Add new user(s) to the list:
+        1. The user clicks `New Messages` button
+        2. The page first displays MessageCreate modal to choose type of the notification which then user clicks.
+        3. According to the chosen type of notification, different MessageCreate Modal is created where user inputs the required fields
+        4. The user clicks `Confirm` button of the modal
+- **Exceptions**:
+    - The user clicks the delete button without any checkboxes checked
+    - The user does not fill up the required fields in the MessageCreate modal
+- **Acceptance Test**:
+    - The messages list is displayed correctly
+    - The message is deleted successfully (DB and page)
+    - The message is added successfully (DB and page)
 
 # 5. User Interface Requirements
 
