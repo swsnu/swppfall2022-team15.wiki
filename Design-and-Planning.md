@@ -186,7 +186,7 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 
 ## 2. Backend Details
 ### 1. E-R Diagram
-![ERD](https://user-images.githubusercontent.com/55076957/198818865-3af6a462-3ff9-4acc-a880-8e9c0948287b.png)
+![ERD](https://user-images.githubusercontent.com/55076957/204077452-ac61dd02-8e3e-4019-8fb4-5c19b606b094.png)
 
 ### 2. Path Table
 | Method | Path | Description |
@@ -652,6 +652,7 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 | 3 | TemplatesList | Finish TemplatesList Functions and Design | 2 | 45 |  |  |
 | 4 | Main Page | Complete project table's view toggle | 4 | 90 |  |  |
 | 4 | CreateMessage | CreateMessage Modal Function for Slack and Design | 4 | 110 |  |  |
+| 4 | Message Page | Finish Tab-based Message Page Function and Design | 3 | 80 |  |   | 
 | 4 | SideBar | Add Sidebar Logo, User Tab (design only) and Tab Item Hover action | 3 | 80 |  |  |
 | 4 | Login | Finish Frontend and Backend Tokenization (User state, Project State, Notification State) | 4 | 100 |  |  |
 | 4 | Backend Reconstruction | Reconstruct Backend Table with Notification Group | 4 | 120 |  |  |
