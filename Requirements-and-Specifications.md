@@ -1,13 +1,17 @@
+# Requirements and Specifications
+
 # **Document Revision History**
+
 - `Rev. 1.0 2022-10-15` - initial version
 - `Rev. 1.1 2022-11-04` - after mid presentation
 - `Rev. 1.2 2022-11-26` - Sprint 4
+- `Rev. 1.3 2022-12-09` - Sprint 5
 
 # 1. **Project Abstract**
 
 - NotiManager is a web service built to help users send notifications to more significant numbers of targets conveniently. Our service is looking to provide our customers with a reliable and easy-to-use notification system.
 - More specifically, our service is a universal notification system that allows customers to send web push, emails, webhooks, and such to external targets at any time on their demand using multiple protocols for server environments. We will also implement a dead letter queue as storage for messages that failed to be delivered.
-- In addition, we also provide two additional features that directly help our customers build their content. First, we provide them with reusable templates that can simply be chosen and filled in. We are planning to prepare templates for ads, news, surveys, updates, and more. Second, we are to implement a feature that suggests texts, where our customers can get help while writing messages as an option to complete a sentence with a single click, simplifying the creation problem into selection.
+- In addition, we also provide two additional features that directly help our customers build their content. We are to implement a feature that suggests texts, where our customers can get help while writing messages as an option to complete a sentence with a single click, simplifying the creation problem into selection.
 - Finally, we show data analysis results to our customers. When our customers use templates from our suggestions, their users’ replies will be collected by our APIs. Using the data collected, we will show stats to our customers that are potentially very useful to them.
 
 # 2. **Customers**
@@ -29,8 +33,8 @@
 ## 4-1. Authorization
 
 ### 4-1-1. Sign Up (Create Account)
-<img width="300" alt="image" src="https://user-images.githubusercontent.com/35989106/201512694-9a23924d-0e29-47d9-8148-927cdaf2cc06.png">
 
+<img width="300" alt="image" src="[https://user-images.githubusercontent.com/35989106/201512694-9a23924d-0e29-47d9-8148-927cdaf2cc06.png](https://user-images.githubusercontent.com/35989106/201512694-9a23924d-0e29-47d9-8148-927cdaf2cc06.png)">
 
 - **Actors**: Users who want to join our service
 - **Precondition**: The user has not created his/her account yet
@@ -51,7 +55,8 @@
     - The user should be redirected to the login page
 
 ### 4-1-2. Sign In (Login)
-<img width="300" alt="image" src="https://user-images.githubusercontent.com/35989106/201512582-7d5be85a-87b0-4fff-9015-6b78bf4ec29b.png">
+
+<img width="300" alt="image" src="[https://user-images.githubusercontent.com/35989106/201512582-7d5be85a-87b0-4fff-9015-6b78bf4ec29b.png](https://user-images.githubusercontent.com/35989106/201512582-7d5be85a-87b0-4fff-9015-6b78bf4ec29b.png)">
 
 - **Actors**: Users already signed up for the service
 - **Precondition**: The user has already created his/her account in the past
@@ -68,13 +73,13 @@
 - **Acceptance Test**:
     - If the user fills in the correct id and password combination, the user successfully logs in and is redirected to the main page
 
-
 ## 4-2. Main Page
 
 ### 4-2-1. View Main Page
-<img width="1000" alt="image" src="https://user-images.githubusercontent.com/35989106/201513307-d4263756-f5cd-49ed-a397-ccc6dcf61e58.png">
-<img width="1000" alt="image" src="https://user-images.githubusercontent.com/55076957/204077626-bc9e5651-b857-4030-aa9c-fd6c36381ad9.png">
-<img width="1000" alt="image" src="https://user-images.githubusercontent.com/55076957/204077624-7ff070ec-36ec-4072-9a4b-4cc114929757.png">
+
+<img width="1000" alt="image" src="[https://user-images.githubusercontent.com/35989106/201513307-d4263756-f5cd-49ed-a397-ccc6dcf61e58.png](https://user-images.githubusercontent.com/35989106/201513307-d4263756-f5cd-49ed-a397-ccc6dcf61e58.png)">
+<img width="1000" alt="image" src="[https://user-images.githubusercontent.com/55076957/204077626-bc9e5651-b857-4030-aa9c-fd6c36381ad9.png](https://user-images.githubusercontent.com/55076957/204077626-bc9e5651-b857-4030-aa9c-fd6c36381ad9.png)">
+<img width="1000" alt="image" src="[https://user-images.githubusercontent.com/55076957/204077624-7ff070ec-36ec-4072-9a4b-4cc114929757.png](https://user-images.githubusercontent.com/55076957/204077624-7ff070ec-36ec-4072-9a4b-4cc114929757.png)">
 
 - **Actors**: Users
 - **Precondition**: The user must be logged in
@@ -96,9 +101,9 @@
 
 ### 4-2-2. MultiStep Form Page
 
-<img width="1000" alt="image" src="https://user-images.githubusercontent.com/55076957/204078263-9b45bce1-578f-4397-babe-60c4e27edf44.png">
-<img width="1000" alt="image" src="https://user-images.githubusercontent.com/55076957/204078313-6783f0b7-c856-4695-aacb-7e02f704c2b4.png">
-<img width="1000" alt="image" src="https://user-images.githubusercontent.com/55076957/204078325-c0cc356d-38f8-457c-968a-ea95bfd3adfc.png">
+<img width="1000" alt="image" src="[https://user-images.githubusercontent.com/55076957/204078263-9b45bce1-578f-4397-babe-60c4e27edf44.png](https://user-images.githubusercontent.com/55076957/204078263-9b45bce1-578f-4397-babe-60c4e27edf44.png)">
+<img width="1000" alt="image" src="[https://user-images.githubusercontent.com/55076957/204078313-6783f0b7-c856-4695-aacb-7e02f704c2b4.png](https://user-images.githubusercontent.com/55076957/204078313-6783f0b7-c856-4695-aacb-7e02f704c2b4.png)">
+<img width="1000" alt="image" src="[https://user-images.githubusercontent.com/55076957/204078325-c0cc356d-38f8-457c-968a-ea95bfd3adfc.png](https://user-images.githubusercontent.com/55076957/204078325-c0cc356d-38f8-457c-968a-ea95bfd3adfc.png)">
 
 - **Actors**: Users
 - **Precondition**: The user must be logged in and have created 1 or more projects
@@ -121,7 +126,8 @@
 ## 4-3. Projects
 
 ### 4-3-1. Create Project
-<img width="860" alt="image" src="https://user-images.githubusercontent.com/35989106/201512762-d85d3c05-aeb2-42ba-a48b-61fa4ea4e557.png">
+
+<img width="860" alt="image" src="[https://user-images.githubusercontent.com/35989106/201512762-d85d3c05-aeb2-42ba-a48b-61fa4ea4e557.png](https://user-images.githubusercontent.com/35989106/201512762-d85d3c05-aeb2-42ba-a48b-61fa4ea4e557.png)">
 
 - **Actors**: Users
 - **Precondition**: The user must be logged in
@@ -140,11 +146,12 @@
     - A new project with the name entered is created
 
 ### 4-3-2. View Projects
-<img width="1000" alt="image" src="https://user-images.githubusercontent.com/35989106/201512787-ead46cb2-cf1e-471e-90fd-fcfc9777e4b5.png">
+
+<img width="1000" alt="image" src="[https://user-images.githubusercontent.com/35989106/201512787-ead46cb2-cf1e-471e-90fd-fcfc9777e4b5.png](https://user-images.githubusercontent.com/35989106/201512787-ead46cb2-cf1e-471e-90fd-fcfc9777e4b5.png)">
 
 - **Actors**: Users
 - **Precondition**: The user must be logged in and have created 1 or more projects
-- **Trigger**:  The user clicks `Projects` button on the sidebar
+- **Trigger**: The user clicks `Projects` button on the sidebar
 - **Scenario**:
     - View Projects:
         1. The page displays a list of projects with its name, type of project (type of target users), and the most recently sent notification
@@ -154,8 +161,8 @@
     - The list is displayed correctly
 
 ### 4-3-3. View Project Detail (Notification History)
-<img width="1000" alt="image" src="https://user-images.githubusercontent.com/35989106/201512837-cd11feb0-efb7-4a82-b5b1-b5d88a4fe164.png">
 
+<img width="1000" alt="image" src="[https://user-images.githubusercontent.com/35989106/201512837-cd11feb0-efb7-4a82-b5b1-b5d88a4fe164.png](https://user-images.githubusercontent.com/35989106/201512837-cd11feb0-efb7-4a82-b5b1-b5d88a4fe164.png)">
 
 - **Actors**: Users
 - **Precondition**: The user must be logged in and have created 1 or more projects
@@ -175,7 +182,8 @@
     - The page is displayed correctly
 
 ### 4-3-4. Create New Notification
-<img width="1000" alt="image" src="https://user-images.githubusercontent.com/35989106/201512827-3afa967e-4e74-4b54-8728-1db4eac7104e.png">
+
+<img width="1000" alt="image" src="[https://user-images.githubusercontent.com/35989106/201512827-3afa967e-4e74-4b54-8728-1db4eac7104e.png](https://user-images.githubusercontent.com/35989106/201512827-3afa967e-4e74-4b54-8728-1db4eac7104e.png)">
 ( More fields and steps should be added including TargetUser / Message Creation )
 
 - **Actors**: Users who want to send notifications
@@ -201,10 +209,10 @@
 ## 4-4. Targets
 
 ### 4-4-1. View and Manage Target User List
-<img width="1000" alt="image" src="https://user-images.githubusercontent.com/35989106/201512868-0433556b-334f-4d83-a3c8-88930f5437c3.png">
 
-<img width="801" alt="image" src="https://user-images.githubusercontent.com/35989106/201512889-af23d049-7e10-410e-bcd7-c9e5c2ba2d35.png">
+<img width="1000" alt="image" src="[https://user-images.githubusercontent.com/35989106/201512868-0433556b-334f-4d83-a3c8-88930f5437c3.png](https://user-images.githubusercontent.com/35989106/201512868-0433556b-334f-4d83-a3c8-88930f5437c3.png)">
 
+<img width="801" alt="image" src="[https://user-images.githubusercontent.com/35989106/201512889-af23d049-7e10-410e-bcd7-c9e5c2ba2d35.png](https://user-images.githubusercontent.com/35989106/201512889-af23d049-7e10-410e-bcd7-c9e5c2ba2d35.png)">
 
 - **Actors**: Users
 - **Precondition**: The user must be logged in and have created 1 or more projects
@@ -228,30 +236,9 @@
     - The target user is deleted successfully (DB and page)
     - The target user is added successfully (DB and page)
 
-## 4-5. Templates
+## 4-5. History
 
-### 4-5-1. View Templates List
-
-- **Actors**: Users
-- **Precondition**: The user must be logged in
-- **Trigger**: The user clicks `Templates` button on the sidebar
-- **Scenario**:
-    - View Templates List:
-        1. The page displays available the templates list with compatible sending types as well as a `filter` button
-    - Filter templates with sending types
-        1. The user clicks the `filter` button
-        2. The page displays alerts with sending types
-        3. The user chooses sending types
-        4. The user clicks `Confirm` button
-        5. The page displays templates that are compatible with the sending types chosen by the user
-- **Exceptions**:
-    - The user does not choose any sending types in the alert
-- **Acceptance Test**:
-    - The template list is displayed correctly and can be filtered
-
-## 4-6. History
-
-### 4-6-1. View All Notification Histories
+### 4-5-1. View All Notification Histories
 
 - **Actors**: Users
 - **Precondition**: The user must be logged in and have created 1 or more projects
@@ -269,21 +256,22 @@
 - **Acceptance Test:**
     - The page is displayed correctly
 
-## 4-7. Messages
+## 4-6. Messages
 
-### 4-4-1. View and Manage Message List
-<img width="1439" alt="Message Page Tabs" src="https://user-images.githubusercontent.com/55076957/204076830-f8648379-0ff6-463b-91e7-db9f584cb6ee.png">
+### 4-6-1. View and Manage Message List
 
-<img width="1440" alt="MessageCreateModal Type" src="https://user-images.githubusercontent.com/55076957/204076838-04d991be-bed5-48af-a1ef-b114c579abc3.png">
+<img width="1439" alt="Message Page Tabs" src="[https://user-images.githubusercontent.com/55076957/204076830-f8648379-0ff6-463b-91e7-db9f584cb6ee.png](https://user-images.githubusercontent.com/55076957/204076830-f8648379-0ff6-463b-91e7-db9f584cb6ee.png)">
 
-<img width="1439" alt="MessageCreateModal HelperText" src="https://user-images.githubusercontent.com/55076957/204076843-fcb961f1-464d-4b71-a69b-79c56dac7c96.png">
+<img width="1440" alt="MessageCreateModal Type" src="[https://user-images.githubusercontent.com/55076957/204076838-04d991be-bed5-48af-a1ef-b114c579abc3.png](https://user-images.githubusercontent.com/55076957/204076838-04d991be-bed5-48af-a1ef-b114c579abc3.png)">
+
+<img width="1439" alt="MessageCreateModal HelperText" src="[https://user-images.githubusercontent.com/55076957/204076843-fcb961f1-464d-4b71-a69b-79c56dac7c96.png](https://user-images.githubusercontent.com/55076957/204076843-fcb961f1-464d-4b71-a69b-79c56dac7c96.png)">
 
 - **Actors**: Users
 - **Precondition**: The user must be logged in
 - **Trigger**: User clicks `Messages`button on the sidebar
 - **Scenarios**:
     - View Messages List:
-        1. The page displays a list of messages and their related data according to its respective notification type. 
+        1. The page displays a list of messages and their related data according to its respective notification type.
     - Delete existing messages in the list:
         1. The user checks the checkboxes of the messages he/she wants to remove from the list
         2. The user clicks `Delete` button
@@ -345,6 +333,6 @@
         5. History Page
             - Sent Notifications List
 
-
 Figure 1. User Interface Draft (created with Miro)
-![Team 15_Sprint 1_User Stories](https://user-images.githubusercontent.com/55076957/199636551-c89404cf-5e19-4193-a8fa-4bf8862dad30.jpg)
+
+![https://user-images.githubusercontent.com/55076957/199636551-c89404cf-5e19-4193-a8fa-4bf8862dad30.jpg](https://user-images.githubusercontent.com/55076957/199636551-c89404cf-5e19-4193-a8fa-4bf8862dad30.jpg)
