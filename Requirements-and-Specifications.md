@@ -12,7 +12,7 @@
 - NotiManager is a web service built to help users send notifications to more significant numbers of targets conveniently. Our service is looking to provide our customers with a reliable and easy-to-use notification system.
 - More specifically, our service is a universal notification system that allows customers to send web push, emails, webhooks, and such to external targets at any time on their demand using multiple protocols for server environments. We will also implement a dead letter queue as storage for messages that failed to be delivered.
 - In addition, we also provide two additional features that directly help our customers build their content. We are to implement a feature that suggests texts, where our customers can get help while writing messages as an option to complete a sentence with a single click, simplifying the creation problem into selection.
-- Finally, we show data analysis results to our customers. When our customers use templates from our suggestions, their users’ replies will be collected by our APIs. Using the data collected, we will show stats to our customers that are potentially very useful to them.
+- Finally, we show data analysis results to our customers. When our customers send notifications, their users’ replies will be collected by our APIs. Using the data collected, we will show stats to our customers that are potentially very useful to them.
 
 # 2. **Customers**
 
@@ -25,8 +25,8 @@
 
 # 3. **Competitive Landscape**
 
-- Following the trend of rapid growth in the software industry, we have found that there are numerous notification systems already in service *(OneSignal, LeanPlum, Pushbots)*. However, these services are specialized to certain types of customers, and certain types of target recipients. Also, as a customer, because there are so many types on the market, it is difficult for them to find the very best system that suits their needs. Our product aims to unify these into one service so that it is easier for customers to find and use a universal, but simple and reliable notification system. Our customers will only need to choose their desired type of message and target with a few clicks. Another advantage of a universal system is that it can become the foundation for newer ideas and developments. For example, we can work with people who constantly build new templates for our customers to use.
-- Plus, although notification itself is a must-have feature, it isn’t the main concern for businesses. Their interest lies heavier on other factors such as reliability, efficiency, and reusability. Our goal is to satisfy the interests of our customers by improving reliability and suggesting templates through the features we have mentioned above. Ultimately building an efficient system responsible for multiple issues that are brought up by the customers.
+- Following the trend of rapid growth in the software industry, we have found that there are numerous notification systems already in service *(OneSignal, LeanPlum, Pushbots)*. However, these services are specialized to certain types of customers, and certain types of target recipients. Also, as a customer, because there are so many types on the market, it is difficult for them to find the very best system that suits their needs. Our product aims to unify these into one service so that it is easier for customers to find and use a universal, but simple and reliable notification system. Our customers will only need to choose their desired type of message and target with a few clicks. Another advantage of a universal system is that it can become the foundation for newer ideas and developments.
+- Plus, although notification itself is a must-have feature, it isn’t the main concern for businesses. Their interest lies heavier on other factors such as reliability, efficiency, and reusability. Our goal is to satisfy the interests of our customers by improving reliability through the features we have mentioned above. Ultimately building an efficient system responsible for multiple issues that are brought up by the customers.
 
 # 4. User Stories
 
@@ -89,7 +89,7 @@
 - **Scenario**:
     - Main Page:
         1. The page displays:
-            - App logo, `User`, `Home`, `Projects` , `Targets`, `Messages`, `Templates` , `History`, `logout` buttons on the sidebar
+            - App logo, `User`, `Home`, `Projects` , `Targets`, `Messages`, `History`, `logout` buttons on the sidebar
             - Table of projects and view toggle button
             - List of upcoming notifications
             - Simplified analysis of notifications in the past
@@ -193,7 +193,7 @@
     - Create New Notification:
         1. The page displays
             - Notification type, target user, and message fields
-            - Content fields (depends on the template chosen)
+            - Content fields
             - `CONFIRM` button
         2. The user selects the notification type
         3. The user selects the target user
@@ -306,7 +306,6 @@
         - Home Button
         - Projects Button
         - Targets Button
-        - Templates Button
         - History Button
     2. Separate Pages:
         1. Main Page (Home)
@@ -327,10 +326,7 @@
             - Target Users List
             - Add Target(s) Button
             - Remove Target(s) Button
-        4. Templates Page
-            - Templates List
-            - Filter Button
-        5. History Page
+        4. History Page
             - Sent Notifications List
 
 Figure 1. User Interface Draft (created with Miro)
