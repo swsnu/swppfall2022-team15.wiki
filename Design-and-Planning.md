@@ -315,7 +315,7 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 
 ### 1. E-R Diagram
 
-![https://user-images.githubusercontent.com/55076957/204077452-ac61dd02-8e3e-4019-8fb4-5c19b606b094.png](https://user-images.githubusercontent.com/55076957/204077452-ac61dd02-8e3e-4019-8fb4-5c19b606b094.png)
+![image](https://user-images.githubusercontent.com/112914763/206840744-598f8044-300f-45e6-b342-0dda1fcae673.png)
 
 ### 2. Path Table
 
