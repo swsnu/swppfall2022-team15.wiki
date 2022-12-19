@@ -6,6 +6,7 @@
 - `Rev. 1.1 2022-11-12` - Revised at Sprint 3
 - `Rev. 1.2 2022-11-26` - Sprint 4
 - `Rev. 1.3 2022-12-09` - Sprint 5
+- `Rev. 1.4 2022-12-19` - Final Report
 
 # 1. System Architecture
 
@@ -243,7 +244,8 @@ Except for Sign In and Sign Up page, there is a side bar with 'Home', 'Projects'
 
 ### 1. View
 
-![https://user-images.githubusercontent.com/55076957/198818776-41ca7cfb-8704-479a-9aa6-92d9a9f066b4.jpg](https://user-images.githubusercontent.com/55076957/198818776-41ca7cfb-8704-479a-9aa6-92d9a9f066b4.jpg)
+![Team 15 Final Report](https://user-images.githubusercontent.com/55076957/208349365-6d7b9316-151f-43e7-8d72-2f26e868ec53.jpg)
+
 
 ### 2. Components
 
